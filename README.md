@@ -17,7 +17,7 @@
 ### 👩‍💻 About me
 
 - 🎓 Business Analytics undergraduate at **NSBM Green University**, GPA **3.87 / 4.00**
-- 📊 I build **Power BI** and **Tableau** dashboards and **Python / R** analyses
+- 📊 I build **Power BI** and **Tableau** dashboards and **Python / R** analyzes
 - 🧠 Diploma in **Psychology & Counselling**, so I look for the people behind the numbers
 - 🏛️ Executive Board Member, **Students' Business Analytics Circle (SBAC)**
 - 🌱 Currently learning more **SQL** and advanced **DAX**
