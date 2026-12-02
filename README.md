@@ -12,10 +12,6 @@
   <a href="mailto:benaraperera9@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=benaraperera9-code&label=Profile%20views&color=ff014f&style=flat" alt="Profile views" />
-</p>
-
 ---
 
 ### 👩‍💻 About me
@@ -124,26 +120,6 @@
 - 🗄️ Understanding Basic SQL Syntax, Coursera
 
 </details>
-
----
-
-### 📈 GitHub activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=benaraperera9-code&theme=dark&hide_border=true&background=0D1117&ring=FF014F&fire=FF014F&currStreakLabel=FF014F" />
-    <img width="100%" src="https://streak-stats.demolab.com?user=benaraperera9-code&hide_border=true&ring=FF014F&fire=FF014F&currStreakLabel=FF014F" alt="GitHub contribution streak" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=benaraperera9-code&show_icons=true&hide_border=true&theme=github_dark&title_color=FF014F&icon_color=FF014F&count_private=true&include_all_commits=true" />
-    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=benaraperera9-code&show_icons=true&hide_border=true&title_color=FF014F&icon_color=FF014F&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  </picture>
-</p>
-
----
 
 <p align="center">
   <b>📫 Let's connect:</b> I'm always happy to talk about data, dashboards and internship opportunities.<br /><br />
