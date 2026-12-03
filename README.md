@@ -97,7 +97,7 @@
 | 🏥 [Hospital Analytics](https://github.com/benaraperera9-code/hospital-analytics-powerbi) | Power BI | ~55,000 patient records (2019–2024): admissions, billing (1.40bn), length of stay (15.5 days) |
 | ⚽ [FIFA 2026 Player Analytics](https://github.com/benaraperera9-code/fifa-2026-player-analytics) | Power BI | 1,250 players and 3,020 goals: positions, ratings by age and Player of the Match awards |
 | 🛒 [Global Sales Dashboard](https://github.com/benaraperera9-code/global-sales-dashboard-powerbi) | Power BI | My first dashboard: $356K sales, Technology 64.7% of sales, shipping and discount analysis |
-| 👥 HR Analytics Dashboard *(coming soon)* | Power BI | Salary trends, training and attrition by role, overtime and work-life balance |
+| 👥 [HR Analytics Dashboard](https://github.com/benaraperera9-code/hr-analytics-powerbi) | Power BI | 4 pages: workforce, salary trends 2021–2025, training and attrition (16.48% rate), with a decomposition tree |
 
 </details>
 
